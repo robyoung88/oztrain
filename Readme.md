@@ -6,3 +6,7 @@ Testing out the Readme
 classDiagram;
     A <|-- B;
 ```
+
+```mermaid
+    info
+```
