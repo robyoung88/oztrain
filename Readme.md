@@ -3,6 +3,6 @@
 Testing out the Readme
 
 ```mermaid
-graph TD
-    A <|-- B
+classDiagram;
+    A <|-- B;
 ```
