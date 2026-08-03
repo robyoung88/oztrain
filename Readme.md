@@ -3,8 +3,8 @@
 Testing out the Readme
 
 ```mermaid
-classDiagram;
-    A <|-- B;
+classDiagram
+    A <|-- B
 ```
 
 ```mermaid
