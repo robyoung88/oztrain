@@ -8,6 +8,11 @@ classDiagram
 ```
 
 ```mermaid
+---
+  config:
+    class:
+      hideEmptyMembersBox: true
+---
 classDiagram
     class NewsegsModuleResult {
         +str run_module_uuid
